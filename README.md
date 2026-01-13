@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hi, I'm Eslam Salem
 
-<!--
-**eslamalaa1256/eslamalaa1256** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student  
+💻 Programmer | Web Developer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I'm a Computer Engineering student at Badr University in Cairo with a strong passion for programming and problem-solving. I have around 3 years of programming experience and have worked on several practical projects. My goal is to build a successful software company specializing in web and application development.
+
+
+---
+
+## 🛠 Skills
+- Programming Languages: JavaScript
+- Web Development: HTML, CSS, JavaScript
+- Backend & Databases: Firebase
+- Other Skills: Problem Solving, Algorithms, Teamwork
+
+---
+
+## 📂 Projects
+- ⚽ **Yalla Hagz App** – Football field booking web application
+- 🔐 **OTP Authentication System** – Secure login and verification system
+- 🛒 **Kiko Store Website** – E-commerce website project
+- 🌐 **CodeStream Website** – Programming company website
+
+---
+
+## 🎓 Education
+- BUC
+- Faculty of Engineering  
+- Computer Engineering Department  
+
+---
+
+## 📫 Contact Me
+- 📧 Email: eslamalaa112006@gmail.com  
+- 🌐 Portfolio: https://eslamalaa1256.github.io/portfolio  
+- 💼 GitHub: https://github.com/eslamalaa1256  
+
+---
+
+⭐ *Feel free to explore my repositories and projects*
