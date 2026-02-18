@@ -22,7 +22,7 @@ I'm a Computer Engineering student at Badr University in Cairo with a strong pas
 ## 📂 Projects
 - ⚽ **Yalla Hagz App** – Football field booking web application
 - 🔐 **OTP Authentication System** – Secure login and verification system
-- 🛒 **Kiko Store Website** – E-commerce website project
+- 🛒 **lola Store Website** – E-commerce website project
 - 🌐 **CodeStream Website** – Programming company website
 
 ---
